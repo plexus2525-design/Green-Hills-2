@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/Green-Hills/static/css/main.21ffacb8.css",
-    "main.js": "/Green-Hills/static/js/main.6348ea2a.js",
-    "index.html": "/Green-Hills/index.html",
-    "main.21ffacb8.css.map": "/Green-Hills/static/css/main.21ffacb8.css.map",
-    "main.6348ea2a.js.map": "/Green-Hills/static/js/main.6348ea2a.js.map"
+    "main.css": "/Green-Hills-2/static/css/main.21ffacb8.css",
+    "main.js": "/Green-Hills-2/static/js/main.6348ea2a.js",
+    "index.html": "/Green-Hills-2/index.html",
+    "main.21ffacb8.css.map": "/Green-Hills-2/static/css/main.21ffacb8.css.map",
+    "main.6348ea2a.js.map": "/Green-Hills-2/static/js/main.6348ea2a.js.map"
   },
   "entrypoints": [
     "static/css/main.21ffacb8.css",
